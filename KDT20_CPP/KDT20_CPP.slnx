@@ -3,6 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Condition/Condition.vcxproj" Id="65f9ec5b-162e-4d37-aca3-0c1c32154d6e" />
+  <Project Path="Operator/Operator.vcxproj" Id="d7a01c98-6b4c-4588-abc7-17102c12ff11" />
   <Project Path="Print/Print.vcxproj" Id="587007ad-7723-4939-87da-bcc7837caf82" />
   <Project Path="Scan/Scan.vcxproj" Id="1f8800c5-c352-460b-8285-26d2aa84a608" />
   <Project Path="Var/Var.vcxproj" Id="053001bb-4299-4046-97b6-71cdef4af618" />

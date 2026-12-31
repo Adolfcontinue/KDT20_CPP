@@ -1,4 +1,4 @@
-//#include <iostream> <-- 이런 헤더를 아마도 수업때는 계속
+﻿//#include <iostream> <-- 이런 헤더를 아마도 수업때는 계속
 //맨위에 추가할텐데, 사실 위에 헤더 추가(#include)는 지금 이 파일(main.cpp)에 꼭 필요한 것만
 //추가하는게 좋습니다.
 #include <iostream> //C++ 기본 제공 입출력 헤더 추가
@@ -78,8 +78,8 @@ int main()
     //bit   --> 컴퓨터에서 나타내는 가장 작은 크기 단위
     //byte  --> 8bit
     
-    //mb    --> 1024byte
-    //kb    --> 1024mb    
+    //kb    --> 1024byte
+    //mb    --> 1024kb    
     //gb
 
     int minNumber = 0;

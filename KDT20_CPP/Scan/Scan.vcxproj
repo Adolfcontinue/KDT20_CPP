@@ -24,6 +24,7 @@
     <ProjectGuid>{1f8800c5-c352-460b-8285-26d2aa84a608}</ProjectGuid>
     <RootNamespace>Scan</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>02_Scan</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">

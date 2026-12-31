@@ -24,6 +24,7 @@
     <ProjectGuid>{587007ad-7723-4939-87da-bcc7837caf82}</ProjectGuid>
     <RootNamespace>Print</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>01_Print</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">

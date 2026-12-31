@@ -1,4 +1,4 @@
-#include <iostream> //헤더 추가, C++에서 기본적으로 제공하는 입출력 헤더
+﻿#include <iostream> //헤더 추가, C++에서 기본적으로 제공하는 입출력 헤더
 
 //main 함수
 //C++ 프로그램의 시작점, 진입점
@@ -6,7 +6,7 @@ int main()
 {
     std::cout << "================== C style input =======================" << std::endl;
 
-    printf("please numbers input.\n");
+    printf("please 김numbers input.\n");
 
     //int number = 0; <--이런 형태를 가진걸 변수라고 합니다.
     int number = 0;
