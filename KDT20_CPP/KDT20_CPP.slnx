@@ -3,5 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Print/Print.vcxproj" />
+  <Project Path="Print/Print.vcxproj" Id="587007ad-7723-4939-87da-bcc7837caf82" />
+  <Project Path="Scan/Scan.vcxproj" Id="1f8800c5-c352-460b-8285-26d2aa84a608" />
+  <Project Path="Var/Var.vcxproj" Id="053001bb-4299-4046-97b6-71cdef4af618" />
 </Solution>
