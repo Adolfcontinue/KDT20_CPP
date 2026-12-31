@@ -3,6 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="900_Calculator/900_Calculator.vcxproj" Id="eda08ac6-7b66-4329-817f-a6b409fbb04f" />
+  <Project Path="901_Cafe/901_Cafe.vcxproj" Id="5f8bfc00-2c01-446a-8b45-1c996ac3acc5" />
   <Project Path="Condition/Condition.vcxproj" Id="65f9ec5b-162e-4d37-aca3-0c1c32154d6e" />
   <Project Path="Operator/Operator.vcxproj" Id="d7a01c98-6b4c-4588-abc7-17102c12ff11" />
   <Project Path="Print/Print.vcxproj" Id="587007ad-7723-4939-87da-bcc7837caf82" />
