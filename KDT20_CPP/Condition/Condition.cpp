@@ -39,7 +39,6 @@ if - else if - else
 //올바른 잔의 개수를 입력해주세요 출력
 
 
-
 int main()
 {
     /*
